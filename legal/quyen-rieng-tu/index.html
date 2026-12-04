@@ -18,7 +18,8 @@
                 <div
                     style="display: flex; flex-wrap: wrap; align-items: center; gap: 14px; font-size: 13.5px; color: rgb(154, 154, 152);">
                     <span data-testid="legal-version">Phiên bản: app-privacy-vi@2026-08-15</span><span>Cập nhật lần
-                        cuối: 2026-08-15</span>
+                        cuối: 2026-08-15</span><a href="../privacy" data-testid="button-legal-language"
+                        style="background: none; border: 1px solid rgba(255, 255, 255, 0.2); border-radius: 999px; padding: 4px 14px; color: rgb(245, 245, 244); font-size: 13px; font-weight: 600; cursor: pointer; text-decoration: none;">English</a>
                 </div>
             </header>
             <section style="margin-bottom: 32px;">
@@ -336,6 +337,10 @@
             </section>
         </main>
     </div>
+<script>
+const langBtn = document.querySelector('[data-testid="button-legal-language"], [data-testid="button-cookie-settings-language"]');
+if (langBtn) langBtn.addEventListener('click', () => location.href = '../privacy');
+</script>
 </body>
 
 </html>

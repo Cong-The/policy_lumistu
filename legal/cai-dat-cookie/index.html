@@ -102,6 +102,10 @@
             localStorage.setItem(KEY, JSON.stringify(state));
         });
     </script>
+<script>
+const langBtn = document.querySelector('[data-testid="button-legal-language"], [data-testid="button-cookie-settings-language"]');
+if (langBtn) langBtn.addEventListener('click', () => location.href = '../cookie-settings');
+</script>
 </body>
 
 </html>
